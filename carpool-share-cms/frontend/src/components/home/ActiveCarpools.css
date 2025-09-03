@@ -1,0 +1,263 @@
+.active-carpools {
+  padding: 80px 0;
+  background: linear-gradient(to bottom, #f8f9fa 0%, #ffffff 100%);
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  text-align: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.section-title .anticon {
+  font-size: 2rem;
+  color: #667eea;
+}
+
+.carpools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.carpool-card {
+  border-radius: 20px !important;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid #e8e8e8 !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08) !important;
+  position: relative;
+  background: #ffffff !important;
+}
+
+.carpool-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15) !important;
+  border-color: #d9d9d9 !important;
+}
+
+.carpool-card .ant-card-body {
+  padding: 0 !important;
+}
+
+.carpool-header {
+  padding: 1rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.carpool-header::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+  animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.service-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.service-icon {
+  font-size: 2.5rem;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}
+
+.service-info h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: white;
+}
+
+.service-info .ant-tag {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.carpool-content {
+  padding: 1rem;
+}
+
+.price-info {
+  text-align: center;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: linear-gradient(135deg, #f5f7fa 0%, #f0f3f7 100%);
+  border-radius: 12px;
+  position: relative;
+}
+
+.shared-price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.shared-price .currency {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #52c41a;
+}
+
+.shared-price .amount {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #52c41a 0%, #389e0d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.shared-price .period {
+  font-size: 1rem;
+  color: #8c8c8c;
+  font-weight: 500;
+}
+
+.original-price {
+  font-size: 0.875rem;
+  color: #8c8c8c;
+  text-decoration: line-through;
+}
+
+.participants-info {
+  margin-bottom: 1rem;
+}
+
+.participants-info .ant-progress {
+  margin-bottom: 0.5rem;
+}
+
+.participants-info .ant-progress-inner {
+  background: #f0f0f0 !important;
+  height: 8px !important;
+  border-radius: 100px !important;
+}
+
+.participants-info .ant-progress-bg {
+  height: 8px !important;
+  border-radius: 100px !important;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+.participants-text {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: #595959;
+}
+
+.participants-text .anticon {
+  margin-right: 0.25rem;
+}
+
+
+.carpool-footer {
+  padding: 0 1rem 1rem;
+}
+
+.carpool-footer .ant-btn {
+  height: 44px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.carpool-footer .ant-btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.carpool-footer .ant-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.carpool-footer .ant-btn[disabled] {
+  background: #f5f5f5;
+  color: #bfbfbf;
+  border: 1px solid #d9d9d9;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .carpools-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .service-icon {
+    font-size: 2.5rem;
+  }
+  
+  .shared-price .amount {
+    font-size: 2rem;
+  }
+}
+
+/* 标签颜色优化 */
+.ant-tag.ant-tag-green {
+  background: #f6ffed;
+  color: #52c41a;
+  border-color: #b7eb8f;
+}
+
+.ant-tag.ant-tag-orange {
+  background: #fff7e6;
+  color: #fa8c16;
+  border-color: #ffd591;
+}
+
+/* 加载动画 */
+.carpool-card.ant-card-loading .ant-card-body {
+  padding: 1.5rem !important;
+}
+
+.carpool-card.ant-card-loading .ant-skeleton {
+  padding: 1rem;
+}

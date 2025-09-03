@@ -1,0 +1,147 @@
+.admin-layout {
+  min-height: 100vh;
+}
+
+.admin-sider {
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.15);
+}
+
+.admin-logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  gap: 0.75rem;
+  padding: 0 1rem;
+}
+
+.logo-icon {
+  font-size: 24px;
+  color: #faad14;
+}
+
+.logo-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  white-space: nowrap;
+}
+
+.admin-header {
+  padding: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+  padding: 0 2rem;
+}
+
+.security-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, rgba(250, 173, 20, 0.1) 0%, rgba(250, 173, 20, 0.05) 100%);
+  border: 1px solid rgba(250, 173, 20, 0.2);
+  border-radius: 8px;
+  color: #faad14;
+  font-weight: 500;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.notification-badge {
+  cursor: pointer;
+}
+
+.header-icon {
+  font-size: 20px;
+  color: #595959;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.header-icon:hover {
+  color: #667eea;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.user-info:hover {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.user-name {
+  font-weight: 500;
+  color: #262626;
+}
+
+.user-role {
+  font-size: 12px;
+  color: #8c8c8c;
+  padding: 0.125rem 0.5rem;
+  background: rgba(102, 126, 234, 0.1);
+  border-radius: 4px;
+}
+
+.admin-content {
+  margin: 24px;
+}
+
+.content-wrapper {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  min-height: calc(100vh - 64px - 48px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* 菜单样式优化 */
+.admin-layout .ant-menu-dark {
+  background: transparent;
+}
+
+.admin-layout .ant-menu-dark .ant-menu-item-selected {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.admin-layout .ant-menu-dark .ant-menu-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .header-content {
+    padding: 0 1rem;
+  }
+  
+  .security-badge {
+    font-size: 12px;
+    padding: 0.25rem 0.5rem;
+  }
+  
+  .user-role {
+    display: none;
+  }
+}

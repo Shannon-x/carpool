@@ -1,0 +1,287 @@
+/* 拼车管理页面样式 */
+.carpools-page {
+  min-height: 100vh;
+  background: #f0f2f5;
+  padding: 1.5rem;
+}
+
+.carpools-page .ant-card {
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: none;
+}
+
+.carpools-page .ant-card-head {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 16px 16px 0 0;
+  border: none;
+}
+
+.carpools-page .ant-card-head-title {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* 搜索栏美化 */
+.carpools-page .ant-input-affix-wrapper {
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+  transition: all 0.3s;
+}
+
+.carpools-page .ant-input-affix-wrapper:hover {
+  border-color: #667eea;
+}
+
+.carpools-page .ant-input-affix-wrapper-focused {
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2);
+}
+
+.carpools-page .ant-select-selector {
+  border-radius: 8px !important;
+  border: 1px solid #e8e8e8 !important;
+  transition: all 0.3s;
+}
+
+.carpools-page .ant-select:not(.ant-select-disabled):hover .ant-select-selector {
+  border-color: #667eea !important;
+}
+
+.carpools-page .ant-select-focused .ant-select-selector {
+  border-color: #667eea !important;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2) !important;
+}
+
+/* 表格美化 */
+.carpools-page .ant-table {
+  font-size: 0.875rem;
+}
+
+.carpools-page .ant-table-thead > tr > th {
+  background: #f5f5f5;
+  font-weight: 600;
+  color: #262626;
+  border-bottom: 2px solid #e8e8e8;
+}
+
+.carpools-page .ant-table-tbody > tr > td {
+  padding: 1rem 0.75rem;
+  vertical-align: middle;
+}
+
+.carpools-page .ant-table-tbody > tr:hover > td {
+  background: #fafafa;
+}
+
+/* 服务图标样式 */
+.carpools-page .service-icon {
+  font-size: 2rem;
+  margin-right: 0.5rem;
+}
+
+/* 价格显示样式 */
+.carpools-page .price-display {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.carpools-page .shared-price {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #52c41a;
+}
+
+.carpools-page .original-price {
+  font-size: 0.75rem;
+  color: #8c8c8c;
+  text-decoration: line-through;
+}
+
+.carpools-page .savings-text {
+  font-size: 0.75rem;
+  color: #fa8c16;
+  font-weight: 500;
+}
+
+/* 进度条美化 */
+.carpools-page .ant-progress-inner {
+  background: #f0f0f0 !important;
+  border-radius: 100px !important;
+}
+
+.carpools-page .ant-progress-bg {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  border-radius: 100px !important;
+}
+
+/* 按钮样式 */
+.carpools-page .ant-btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  height: 40px;
+  font-weight: 500;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.25);
+  transition: all 0.3s;
+}
+
+.carpools-page .ant-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.35);
+}
+
+/* Modal美化 */
+.carpools-page .ant-modal-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px 16px 0 0;
+  border: none;
+  padding: 1.5rem;
+}
+
+.carpools-page .ant-modal-title {
+  color: white;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.carpools-page .ant-modal-close {
+  color: white;
+}
+
+.carpools-page .ant-modal-close:hover {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.carpools-page .ant-modal-content {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.carpools-page .ant-modal-body {
+  padding: 2rem;
+}
+
+/* Form样式 */
+.carpools-page .ant-form-item-label > label {
+  font-weight: 500;
+  color: #262626;
+}
+
+.carpools-page .ant-input,
+.carpools-page .ant-input-number,
+.carpools-page .ant-picker {
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+  transition: all 0.3s;
+}
+
+.carpools-page .ant-input:hover,
+.carpools-page .ant-input-number:hover,
+.carpools-page .ant-picker:hover {
+  border-color: #667eea;
+}
+
+.carpools-page .ant-input:focus,
+.carpools-page .ant-input-number:focus,
+.carpools-page .ant-picker-focused {
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2);
+}
+
+/* 详情Modal样式 */
+.carpool-detail-section {
+  margin-bottom: 1.5rem;
+}
+
+.carpool-detail-section h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.detail-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.detail-info-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-info-label {
+  font-size: 0.875rem;
+  color: #8c8c8c;
+  margin-bottom: 0.25rem;
+}
+
+.detail-info-value {
+  font-size: 1rem;
+  color: #262626;
+  font-weight: 500;
+}
+
+/* 成员列表样式 */
+.member-card {
+  background: #f5f5f5;
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition: all 0.3s;
+}
+
+.member-card:hover {
+  background: #f0f0f0;
+  transform: translateY(-2px);
+}
+
+.member-info {
+  flex: 1;
+}
+
+.member-name {
+  font-weight: 500;
+  color: #262626;
+}
+
+.member-email {
+  font-size: 0.75rem;
+  color: #8c8c8c;
+}
+
+.member-crown {
+  color: #faad14;
+  font-size: 1.25rem;
+}
+
+/* 标签优化 */
+.carpools-page .ant-tag {
+  border-radius: 6px;
+  padding: 0.25rem 0.75rem;
+  font-weight: 500;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .detail-info-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .carpools-page .ant-table {
+    font-size: 0.75rem;
+  }
+  
+  .carpools-page .ant-table-tbody > tr > td {
+    padding: 0.75rem 0.5rem;
+  }
+}

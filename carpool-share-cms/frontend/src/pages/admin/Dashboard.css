@@ -1,0 +1,96 @@
+.admin-dashboard {
+  padding: 1.5rem;
+  background: #f0f2f5;
+  min-height: 100vh;
+}
+
+.admin-dashboard .page-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.admin-dashboard .stat-card {
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: none;
+  transition: all 0.3s;
+}
+
+.admin-dashboard .stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.admin-dashboard .stat-card .ant-statistic-title {
+  color: #8c8c8c;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.admin-dashboard .stat-card .ant-statistic-content {
+  font-weight: 600;
+}
+
+.admin-dashboard .ant-progress {
+  margin-top: 1rem;
+}
+
+.admin-dashboard .growth-rate {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: #595959;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.admin-dashboard .chart-card {
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: none;
+}
+
+.admin-dashboard .chart-card .ant-card-head {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.admin-dashboard .chart-card .ant-card-head-title {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.admin-dashboard .transaction-card {
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: none;
+}
+
+.admin-dashboard .transaction-card .ant-card-head {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.admin-dashboard .transaction-card .ant-table {
+  font-size: 0.875rem;
+}
+
+.admin-dashboard .transaction-card .ant-table-thead > tr > th {
+  background: #fafafa;
+  font-weight: 600;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .admin-dashboard {
+    padding: 1rem;
+  }
+  
+  .admin-dashboard .page-title {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+}

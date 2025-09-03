@@ -1,0 +1,82 @@
+.member-dashboard {
+  padding: 1.5rem;
+  background: #f0f2f5;
+  min-height: 100vh;
+}
+
+.member-dashboard .welcome-section {
+  margin-bottom: 2rem;
+}
+
+.member-dashboard .welcome-section h1 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.member-dashboard .welcome-section p {
+  color: #595959;
+  font-size: 1rem;
+}
+
+.member-dashboard .stat-card {
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: none;
+  transition: all 0.3s;
+}
+
+.member-dashboard .stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.member-dashboard .stat-card .ant-statistic-title {
+  color: #8c8c8c;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.member-dashboard .stat-card .ant-statistic-content {
+  font-weight: 600;
+}
+
+.member-dashboard .carpool-card,
+.member-dashboard .payment-card {
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: none;
+}
+
+.member-dashboard .carpool-card .ant-card-head,
+.member-dashboard .payment-card .ant-card-head {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.member-dashboard .ant-table {
+  font-size: 0.875rem;
+}
+
+.member-dashboard .ant-table-thead > tr > th {
+  background: #fafafa;
+  font-weight: 600;
+}
+
+.member-dashboard .ant-progress {
+  margin-top: 0.5rem;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .member-dashboard {
+    padding: 1rem;
+  }
+  
+  .member-dashboard .welcome-section h1 {
+    font-size: 1.5rem;
+  }
+}

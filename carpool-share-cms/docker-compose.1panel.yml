@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+  # 后端服务 - 使用主机网络模式以连接1Panel服务
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: carpool_backend:latest
+    container_name: carpool_backend
+    network_mode: host
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: ${NODE_ENV:-production}
+      PORT: ${PORT:-3001}
+      # 使用localhost连接1Panel服务
+      DB_HOST: localhost
+      DB_PORT: 5432
+      DB_USERNAME: ${DB_USERNAME}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_DATABASE: ${DB_DATABASE}
+      REDIS_HOST: localhost
+      REDIS_PORT: 6379
+      REDIS_PASSWORD: ${REDIS_PASSWORD}
+      # 功能开关
+      ENABLE_DATABASE: true
+      ENABLE_REDIS: true
+      ENABLE_QUEUES: true
+      ENABLE_MONITORING: true
+      ENABLE_SWAGGER: true
+      # 暂时禁用文件日志以避免winston错误
+      LOG_FILE_ENABLED: false
+    volumes:
+      - ./backend/logs:/app/logs
+      - ./backend/uploads:/app/uploads
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:${PORT:-3001}/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    restart: unless-stopped

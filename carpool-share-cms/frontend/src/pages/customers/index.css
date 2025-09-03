@@ -1,0 +1,142 @@
+.customer-management-page {
+  padding: 1.5rem;
+  background: #f0f2f5;
+  min-height: 100vh;
+}
+
+.customer-management-page .ant-card {
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: none;
+}
+
+.customer-management-page .ant-card-head {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 16px 16px 0 0;
+  border: none;
+}
+
+.customer-management-page .ant-card-head-title {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.table-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.customer-management-page .ant-table {
+  font-size: 0.875rem;
+}
+
+.customer-management-page .ant-table-thead > tr > th {
+  background: #f5f5f5;
+  font-weight: 600;
+  color: #262626;
+  border-bottom: 2px solid #e8e8e8;
+}
+
+.customer-management-page .ant-table-tbody > tr > td {
+  padding: 1rem 0.75rem;
+  vertical-align: middle;
+}
+
+.customer-management-page .ant-table-tbody > tr:hover > td {
+  background: #fafafa;
+}
+
+.customer-management-page .ant-avatar {
+  width: 40px;
+  height: 40px;
+}
+
+.customer-management-page .ant-tag {
+  border-radius: 6px;
+  padding: 0.25rem 0.75rem;
+  font-weight: 500;
+}
+
+.customer-management-page .ant-btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  height: 40px;
+  font-weight: 500;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.25);
+  transition: all 0.3s;
+}
+
+.customer-management-page .ant-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.35);
+}
+
+.customer-management-page .ant-input-affix-wrapper,
+.customer-management-page .ant-select-selector {
+  border-radius: 8px !important;
+  border: 1px solid #e8e8e8 !important;
+  transition: all 0.3s;
+}
+
+.customer-management-page .ant-input-affix-wrapper:hover,
+.customer-management-page .ant-select:hover .ant-select-selector {
+  border-color: #667eea !important;
+}
+
+.customer-management-page .ant-input-affix-wrapper-focused,
+.customer-management-page .ant-select-focused .ant-select-selector {
+  border-color: #667eea !important;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2) !important;
+}
+
+/* Modal样式 */
+.customer-management-page .ant-modal-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px 16px 0 0;
+  border: none;
+  padding: 1.5rem;
+}
+
+.customer-management-page .ant-modal-title {
+  color: white;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.customer-management-page .ant-modal-close {
+  color: white;
+}
+
+.customer-management-page .ant-modal-close:hover {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.customer-management-page .ant-modal-content {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.customer-management-page .ant-modal-body {
+  padding: 2rem;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .table-toolbar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .table-toolbar > * {
+    width: 100%;
+  }
+  
+  .customer-management-page .ant-table {
+    font-size: 0.75rem;
+  }
+}

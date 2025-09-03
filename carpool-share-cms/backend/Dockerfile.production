@@ -1,0 +1,29 @@
+# Production stage
+FROM node:18-alpine
+
+WORKDIR /app
+
+# Install dumb-init for proper signal handling and curl for health checks
+RUN apk add --no-cache dumb-init curl
+
+# Copy package files
+COPY package*.json ./
+
+# Install production dependencies only
+RUN npm ci --only=production && npm cache clean --force
+
+# Copy production server
+COPY src/production-server.ts ./
+
+# Install TypeScript and compile
+RUN npm install -g typescript
+RUN tsc production-server.ts --esModuleInterop --skipLibCheck --resolveJsonModule --outDir .
+
+# Expose port
+EXPOSE 3001
+
+# Use dumb-init to handle signals properly
+ENTRYPOINT ["dumb-init", "--"]
+
+# Start the application
+CMD ["node", "production-server.js"]

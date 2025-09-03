@@ -1,0 +1,66 @@
+version: '3.8'
+
+services:
+  backend:
+    container_name: carpool-backend
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "3001:3001"
+    environment:
+      - NODE_ENV=production
+      - PORT=3001
+      - API_PREFIX=/api/v1
+      - DB_HOST=1Panel-postgresql-mb5i
+      - DB_PORT=5432
+      - DB_USERNAME=carcms
+      - DB_PASSWORD=carcms
+      - DB_DATABASE=carcms
+      - REDIS_HOST=1Panel-redis-gJZR
+      - REDIS_PORT=6379
+      - REDIS_PASSWORD=redis_zsisjn
+      - REDIS_DB=0
+      - JWT_SECRET=jK8nP4qR7tU9wX2zA5cE8fH3jM6pS9vB
+      - JWT_REFRESH_SECRET=aF5hJ8kL2nP6qT9uW3xC7eB4gN1mR8sV
+      - FRONTEND_URL=https://cms.yun7.de
+      - STRIPE_SECRET_KEY=sk_test_placeholder
+      - STRIPE_WEBHOOK_SECRET=whsec_placeholder
+    networks:
+      - 1panel-network
+    restart: unless-stopped
+    volumes:
+      - ./backend/logs:/app/logs
+      - ./backend/uploads:/app/uploads
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3001/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  frontend:
+    container_name: carpool-frontend
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        - VITE_API_URL=https://cms.yun7.de/api/v1
+    ports:
+      - "8223:80"
+    environment:
+      - VITE_API_URL=https://cms.yun7.de/api/v1
+    networks:
+      - 1panel-network
+    restart: unless-stopped
+    depends_on:
+      - backend
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:80"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+networks:
+  1panel-network:
+    external: true

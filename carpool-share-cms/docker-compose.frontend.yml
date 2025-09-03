@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  # 前端服务 - 运行在8223端口
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        - VITE_API_URL=/api/v1
+    image: carpool_frontend:latest
+    container_name: carpool_frontend
+    environment:
+      - NODE_ENV=production
+      - NGINX_HOST=localhost
+      - NGINX_PORT=8223
+    network_mode: host
+    volumes:
+      - ./frontend/nginx.host.conf:/etc/nginx/conf.d/default.conf:ro
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8223/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
